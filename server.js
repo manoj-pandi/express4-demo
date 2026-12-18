@@ -15,13 +15,13 @@ app.use("/products", productRouter);
 app.use("/files", fileRouter);
 
 // Clear the cache. cache.del() is our own helper, not Express, so it is fine.
-app.del("/cache", (req, res) => {
+app.delete("/cache", (req, res) => {
   cache.del("products");
-  res.send(204);
+  res.sendStatus(204);
 });
 
 app.get("*", (req, res) => {
-  res.send("Page not found", 404);
+  res.status(404).send("Page not found");
 });
 
 app.listen(3000);
