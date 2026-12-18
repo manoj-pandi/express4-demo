@@ -1,1 +1,6 @@
 testing webhook update
+Expected within ~30 seconds:
+
+On PR #2: a new comment from upgradelens-scanner[bot]. That's correct: it's a different bot from the dev one, so it writes its own comment.
+UpgradeLens Scanner → Advanced → Recent Deliveries: the newest delivery shows a ✅ and response 202
+Vercel → your project → Logs: a line like Webhook: PR #2 … commented
